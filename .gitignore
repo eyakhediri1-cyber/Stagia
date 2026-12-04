@@ -1,0 +1,32 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Java / Gradle
+.gradle/
+**/build/
+*.class
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# Kilo AI and temporary worktrees
+.kilo/
+.kilo-worktrees/
+
+# Credentials and private keys
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
